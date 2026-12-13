@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公式IR確認状況｜優待ナビ</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./ir-catalog.js" defer></script>
+<script defer src="./ir.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="./">優待ナビ</a>
+    <nav aria-label="メインメニュー"><a class="nav-link" href="./#benefits">優待一覧</a><a class="nav-link active" aria-current="page" href="./ir.html">公式IR確認</a></nav>
+  </div>
+</header>
+<main class="shell ir-page">
+  <h1>公式IR確認状況</h1>
+  <p><a class="ir-source" href="./#tdnet">最近の優待関連発表を見る</a></p>
+  <p>東証プライム・スタンダード・グロースの上場銘柄について、各社の株主優待を確認しています。</p>
+  <dl class="ir-stats" id="ir-stats" hidden>
+    <div><dt>対象銘柄</dt><dd id="ir-total"></dd></div>
+    <div><dt>優待あり</dt><dd id="ir-has"></dd></div>
+    <div><dt>優待なしを確認</dt><dd id="ir-none"></dd></div>
+    <div><dt>確認中</dt><dd id="ir-pending"></dd></div>
+  </dl>
+  <div class="ir-filters">
+    <label class="search"><input id="ir-search" type="search" placeholder="銘柄名・証券コードで検索" aria-label="銘柄名・証券コードで検索"></label>
+    <label class="select"><select id="ir-status" aria-label="確認状況"><option value="">すべての確認状況</option><option value="has_benefit">優待あり</option><option value="no_benefit">優待なしを確認</option><option value="pending">確認中</option></select></label>
+  </div>
+  <p id="ir-count" class="results-meta" aria-live="polite">確認台帳を読み込んでいます。</p>
+  <div class="table-wrap ir-table">
+    <table>
+      <thead><tr><th scope="col">銘柄</th><th scope="col">確認状況</th><th scope="col">最終確認日</th><th scope="col">出典・優待内容</th></tr></thead>
+      <tbody id="ir-rows"></tbody>
+    </table>
+  </div>
+  <div id="ir-pages" class="ir-pages" hidden>
+    <button id="ir-previous" class="pick-tab" type="button">前のページ</button>
+    <button id="ir-next" class="pick-tab" type="button">次のページ</button>
+  </div>
+  <p class="data-note"><a href="https://www.jpx.co.jp/markets/statistics-equities/misc/01.html">出典：JPX 東証上場銘柄一覧</a> <span id="ir-as-of"></span> · <a href="https://www.release.tdnet.info/inbs/I_main_00.html">TDnetで新設・変更・廃止の発表を確認</a></p>
+</main>
+</body>
+</html>
