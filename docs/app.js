@@ -13,16 +13,10 @@ const icons = {
   close: '<path d="m6 6 12 12M18 6 6 18"/>',
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
-const withYield = (records) => records.map((entry) => {
-  const cost = entry.price * entry.shares;
-  const dividendYield = 100 * entry.dividend / cost;
-  const benefitYield = entry.value == null || entry.change === 'discontinued' ? null : 100 * entry.value / cost;
-  return { ...entry, cost, dividendYield, benefitYield, totalYield: benefitYield === null ? null : dividendYield + benefitYield };
-});
 let entries = [];
 let catalogRows = [];
 let catalogStatus = '確認台帳を読み込み中';
-let snapshot = null;
+let metrics = {};
 let pickMode = 'growth';
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char]);
 const $ = (id) => document.getElementById(id);
@@ -48,7 +42,7 @@ function renderSections() {
   const category = $('category').value;
   $('category').replaceChildren(new Option('すべてのカテゴリ', ''), ...[...new Set(entries.map((entry) => entry.category))].map((name) => new Option(name, name)));
   $('category').value = [...$('category').options].some((option) => option.value === category) ? category : '';
-  $('data-status').textContent = snapshot ? `データ取得 ${new Intl.DateTimeFormat('ja-JP', {dateStyle:'short', timeStyle:'short', timeZone:'Asia/Tokyo'}).format(new Date(snapshot.updatedAt))} JST` : catalogStatus;
+  $('data-status').textContent = catalogStatus;
   renderPicks();
 }
 function renderPicks() {
@@ -58,7 +52,7 @@ function renderPicks() {
   $('pick-rule').textContent = (growth
     ? '前年同期比で増収・営業増益の銘柄を、営業利益の伸び率が高い順に表示します。'
     : 'PERが0倍超15倍以下、PBRが0倍超1倍以下の銘柄を、PERが低い順に表示します。');
-  const eligible = entries.filter((entry) => entry.change !== 'discontinued');
+  const eligible = entries.filter(entry => growth ? entry.fiscalDate : entry.valuationDate);
   const candidates = growth
     ? eligible.filter((entry) => entry.revenueGrowth > 0 && entry.profitGrowth > 0).sort((a,b) => b.profitGrowth - a.profitGrowth)
     : eligible.filter((entry) => entry.per > 0 && entry.per <= 15 && entry.pbr > 0 && entry.pbr <= 1).sort((a,b) => a.per - b.per);
@@ -70,15 +64,13 @@ function renderPicks() {
         ? `<span>売上高 <strong>+${entry.revenueGrowth}%</strong></span><span>営業利益 <strong>+${entry.profitGrowth}%</strong></span>`
         : `<span>PER <strong>${entry.per}倍</strong></span><span>PBR <strong>${entry.pbr}倍</strong></span>`}</span>
       ${dateNote(growth ? '決算期末' : '株価指標の基準日', growth ? entry.fiscalDate : entry.valuationDate)}
-    </button>`).join('') : `<p class="data-note">${snapshot ? 'この条件に該当する銘柄はありません。' : '株価・業績データがそろい次第、注目銘柄を表示します。'}</p>`;
+    </button>`).join('') : `<p class="data-note">${eligible.length ? 'この条件に該当する銘柄はありません。' : 'この区分の株価・業績データは準備中です。'}</p>`;
 }
 $('growth').onclick = () => { pickMode = 'growth'; renderPicks(); };
 $('value').onclick = () => { pickMode = 'value'; renderPicks(); };
 
 function renderData() {
-  const records = new Map(catalogRows.map(entry => [entry.code, entry]));
-  for (const entry of withYield(snapshot?.entries || [])) records.set(entry.code, entry);
-  entries = [...records.values()];
+  entries = catalogRows.map(entry => ({...entry, ...metrics[entry.code]}));
   const hasValuation = entries.some(entry => entry.cost != null);
   $('budget').closest('label').style.display = hasValuation ? '' : 'none';
   for (const option of $('sort').options) {
@@ -88,6 +80,35 @@ function renderData() {
   if (!hasValuation) $('budget').value = '';
   renderSections();
   render();
+}
+
+async function refreshMetrics() {
+  try {
+    const response = await fetch('https://raw.githubusercontent.com/6b5nkgm2k2-byte/yutai-navi/HEAD/metrics.json',
+      {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(5000)});
+    if (!response.ok) return;
+    const result = (await response.json()).entries;
+    if (!result || typeof result !== 'object' || Array.isArray(result)) return;
+    const cleaned = Object.create(null);
+    for (const [code, row] of Object.entries(result)) {
+      if (!/^[A-Z0-9]{4}$/.test(code) || !row || typeof row !== 'object') continue;
+      cleaned[code] = {};
+      for (const [date, first, second] of [
+        ['fiscalDate','revenueGrowth','profitGrowth'],
+        ['valuationDate','per','pbr'],
+      ]) {
+        if (typeof row[date] !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(row[date]) ||
+            !Number.isFinite(row[first]) || !Number.isFinite(row[second])) continue;
+        cleaned[code][date] = row[date];
+        cleaned[code][first] = row[first];
+        cleaned[code][second] = row[second];
+      }
+    }
+    metrics = cleaned;
+    renderData();
+  } catch {
+    // Keep the last successfully loaded metrics for this visit.
+  }
 }
 
 async function refreshCatalog() {
@@ -224,4 +245,5 @@ document.addEventListener('click', (event) => {
 });
 renderData();
 refreshCatalog();
-setInterval(refreshCatalog, 60_000);
+refreshMetrics();
+setInterval(() => { refreshCatalog(); refreshMetrics(); }, 60_000);
