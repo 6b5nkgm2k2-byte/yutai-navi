@@ -93,6 +93,9 @@ async function refreshMetrics() {
     for (const [code, row] of Object.entries(result)) {
       if (!/^[A-Z0-9]{4}$/.test(code) || !row || typeof row !== 'object') continue;
       cleaned[code] = {};
+      if (typeof row.financialSource === 'string' && /^https:\/\//.test(row.financialSource)) {
+        cleaned[code].financialSource = row.financialSource;
+      }
       for (const [date, first, second] of [
         ['fiscalDate','revenueGrowth','profitGrowth'],
         ['valuationDate','per','pbr'],
@@ -239,6 +242,7 @@ document.addEventListener('click', (event) => {
     ${dateNote('発表日', entry.announcedOn)}
     ${dateNote(entry.isNew ? '初回の権利確定' : '適用時期', entry.startsOn)}
     ${dateNote('優待条件の確認日', entry.checkedOn)}
+    ${entry.financialSource ? `<p><a href="${escapeHtml(entry.financialSource)}" target="_blank" rel="noopener noreferrer">決算短信を確認</a></p>` : ''}
     ${entry.sourceUrl ? `<p><a class="text-button" href="${escapeHtml(entry.sourceUrl)}" target="_blank" rel="noopener noreferrer">公式の優待情報を確認 ${icon('arrow')}</a></p>` : ''}`;
   dialog.setAttribute('aria-labelledby', 'detail-title');
   dialog.showModal();

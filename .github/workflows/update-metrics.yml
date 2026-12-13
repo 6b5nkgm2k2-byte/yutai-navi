@@ -10,14 +10,20 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
-    if: vars.METRICS_SOURCE_URL != ''
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.event.repository.default_branch }}
+      - name: PDFの読み取りツールを準備
+        if: vars.METRICS_SOURCE_URL == ''
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: 公式決算から業績指標を取得
+        if: vars.METRICS_SOURCE_URL == ''
+        run: python3 scripts/update-growth.py
       - name: 指標を取得して検証
+        if: vars.METRICS_SOURCE_URL != ''
         env:
           METRICS_SOURCE_URL: ${{ vars.METRICS_SOURCE_URL }}
         run: python3 scripts/update-metrics.py

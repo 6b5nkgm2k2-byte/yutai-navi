@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "1605": {
+      "financialSource": "https://www.inpex.com/ir/library/upload/result20261112.pdf",
+      "fiscalDate": "2026-09-30",
+      "profitGrowth": 5.7,
+      "revenueGrowth": -6.0
+    },
+    "2425": {
+      "financialSource": "https://www.care.co.jp/cms/wp-content/uploads/2026/11/tanshin_2q_fy2027.pdf",
+      "fiscalDate": "2026-09-30",
+      "profitGrowth": -32.5,
+      "revenueGrowth": -0.6
+    },
+    "4661": {
+      "financialSource": "https://data.swcms.net/file/olc-corp/dam/jcr:2a2fba14-42e4-474f-a270-00ed80ea756c/140120261028557858.pdf",
+      "fiscalDate": "2026-09-30",
+      "profitGrowth": 15.0,
+      "revenueGrowth": 10.3
+    }
+  }
+}
