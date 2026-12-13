@@ -1,10 +1,99 @@
 {
+  "edinetScannedThrough": "2026-12-12",
   "entries": {
+    "1333": {
+      "edinetDocument": "S100YCK1",
+      "edinetSubmittedAt": "2026-06-17 15:00",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCK1.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 2.7,
+      "revenueGrowth": 2.5
+    },
+    "1379": {
+      "edinetDocument": "S100YKAZ",
+      "edinetSubmittedAt": "2026-06-25 15:38",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKAZ.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 6.1,
+      "revenueGrowth": 3.4
+    },
+    "1384": {
+      "edinetDocument": "S100YK1Y",
+      "edinetSubmittedAt": "2026-06-26 14:37",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YK1Y.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 157.9,
+      "revenueGrowth": 19.1
+    },
+    "1430": {
+      "edinetDocument": "S100YXXB",
+      "edinetSubmittedAt": "2026-08-24 14:14",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YXXB.pdf",
+      "fiscalDate": "2026-05-31",
+      "profitGrowth": 12.3,
+      "revenueGrowth": -15.7
+    },
     "1605": {
       "financialSource": "https://www.inpex.com/ir/library/upload/result20261112.pdf",
       "fiscalDate": "2026-09-30",
       "profitGrowth": 5.7,
       "revenueGrowth": -6.0
+    },
+    "1867": {
+      "edinetDocument": "S100YIPR",
+      "edinetSubmittedAt": "2026-06-24 14:00",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIPR.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 30.4,
+      "revenueGrowth": 24.8
+    },
+    "1879": {
+      "edinetDocument": "S100YHI2",
+      "edinetSubmittedAt": "2026-06-25 14:05",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHI2.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 11.4,
+      "revenueGrowth": 5.1
+    },
+    "189A": {
+      "edinetDocument": "S100YZ57",
+      "edinetSubmittedAt": "2026-08-27 16:39",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YZ57.pdf",
+      "fiscalDate": "2026-05-31",
+      "profitGrowth": -9.1,
+      "revenueGrowth": 8.1
+    },
+    "1976": {
+      "edinetDocument": "S100YFOI",
+      "edinetSubmittedAt": "2026-06-22 12:55",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFOI.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -27.7,
+      "revenueGrowth": -9.0
+    },
+    "1992": {
+      "edinetDocument": "S100Y9QZ",
+      "edinetSubmittedAt": "2026-06-26 13:10",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y9QZ.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -29.9,
+      "revenueGrowth": -5.6
+    },
+    "2222": {
+      "edinetDocument": "S100YCOO",
+      "edinetSubmittedAt": "2026-06-23 12:00",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCOO.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 5.6,
+      "revenueGrowth": 8.9
+    },
+    "2269": {
+      "edinetDocument": "S100YILP",
+      "edinetSubmittedAt": "2026-06-24 14:35",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YILP.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 10.2,
+      "revenueGrowth": 1.7
     },
     "2425": {
       "financialSource": "https://www.care.co.jp/cms/wp-content/uploads/2026/11/tanshin_2q_fy2027.pdf",
@@ -12,11 +101,307 @@
       "profitGrowth": -32.5,
       "revenueGrowth": -0.6
     },
+    "245A": {
+      "edinetDocument": "S100ZKAG",
+      "edinetSubmittedAt": "2026-11-27 14:50",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZKAG.pdf",
+      "fiscalDate": "2026-08-31",
+      "profitGrowth": 25.9,
+      "revenueGrowth": 21.0
+    },
+    "2790": {
+      "edinetDocument": "S100YJ0H",
+      "edinetSubmittedAt": "2026-06-24 10:35",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJ0H.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 29.2,
+      "revenueGrowth": -3.7
+    },
+    "3048": {
+      "edinetDocument": "S100ZI7X",
+      "edinetSubmittedAt": "2026-11-17 10:59",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZI7X.pdf",
+      "fiscalDate": "2026-08-31",
+      "profitGrowth": 24.4,
+      "revenueGrowth": 6.8
+    },
+    "3068": {
+      "edinetDocument": "S100YKH9",
+      "edinetSubmittedAt": "2026-06-25 15:35",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKH9.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 69.9,
+      "revenueGrowth": 8.0
+    },
+    "3099": {
+      "edinetDocument": "S100YD7C",
+      "edinetSubmittedAt": "2026-06-17 13:39",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD7C.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 4.9,
+      "revenueGrowth": -1.8
+    },
+    "3179": {
+      "edinetDocument": "S100YHC7",
+      "edinetSubmittedAt": "2026-06-23 15:32",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHC7.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -25.3,
+      "revenueGrowth": -1.4
+    },
+    "3193": {
+      "edinetDocument": "S100Z9DH",
+      "edinetSubmittedAt": "2026-10-27 15:50",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z9DH.pdf",
+      "fiscalDate": "2026-07-31",
+      "profitGrowth": -10.4,
+      "revenueGrowth": 10.6
+    },
+    "3242": {
+      "edinetDocument": "S100Z37J",
+      "edinetSubmittedAt": "2026-09-24 13:15",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z37J.pdf",
+      "fiscalDate": "2026-06-30",
+      "profitGrowth": 19.1,
+      "revenueGrowth": 16.1
+    },
+    "3370": {
+      "edinetDocument": "S100YIJ4",
+      "edinetSubmittedAt": "2026-06-25 12:53",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIJ4.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 40.9,
+      "revenueGrowth": 3.6
+    },
+    "3371": {
+      "edinetDocument": "S100YF8C",
+      "edinetSubmittedAt": "2026-06-19 13:08",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YF8C.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 12.9,
+      "revenueGrowth": 11.1
+    },
+    "3395": {
+      "edinetDocument": "S100YI0O",
+      "edinetSubmittedAt": "2026-06-24 15:39",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI0O.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 41.3,
+      "revenueGrowth": 24.7
+    },
+    "3648": {
+      "edinetDocument": "S100YEL6",
+      "edinetSubmittedAt": "2026-06-19 11:07",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEL6.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 32.4,
+      "revenueGrowth": 15.1
+    },
+    "4337": {
+      "edinetDocument": "S100YDQN",
+      "edinetSubmittedAt": "2026-06-18 15:39",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDQN.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 63.5,
+      "revenueGrowth": 22.0
+    },
+    "4366": {
+      "edinetDocument": "S100YGAU",
+      "edinetSubmittedAt": "2026-06-24 09:00",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGAU.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 2.8,
+      "revenueGrowth": 4.5
+    },
     "4661": {
       "financialSource": "https://data.swcms.net/file/olc-corp/dam/jcr:2a2fba14-42e4-474f-a270-00ed80ea756c/140120261028557858.pdf",
       "fiscalDate": "2026-09-30",
       "profitGrowth": 15.0,
       "revenueGrowth": 10.3
+    },
+    "4665": {
+      "edinetDocument": "S100YEAI",
+      "edinetSubmittedAt": "2026-06-18 15:13",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEAI.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 20.4,
+      "revenueGrowth": 3.1
+    },
+    "4901": {
+      "edinetDocument": "S100YIBH",
+      "edinetSubmittedAt": "2026-06-24 15:49",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIBH.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 0.2,
+      "revenueGrowth": 9.7
+    },
+    "5578": {
+      "edinetDocument": "S100ZJY3",
+      "edinetSubmittedAt": "2026-11-25 16:00",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZJY3.pdf",
+      "fiscalDate": "2026-08-31",
+      "profitGrowth": 38.0,
+      "revenueGrowth": 13.7
+    },
+    "5941": {
+      "edinetDocument": "S100YJT1",
+      "edinetSubmittedAt": "2026-06-25 10:28",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJT1.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 15.9,
+      "revenueGrowth": 2.7
+    },
+    "6305": {
+      "edinetDocument": "S100YIBR",
+      "edinetSubmittedAt": "2026-06-23 16:40",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIBR.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -15.9,
+      "revenueGrowth": 2.5
+    },
+    "6412": {
+      "edinetDocument": "S100YM5Z",
+      "edinetSubmittedAt": "2026-06-26 15:30",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YM5Z.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 56.8,
+      "revenueGrowth": 76.9
+    },
+    "7458": {
+      "edinetDocument": "S100YK39",
+      "edinetSubmittedAt": "2026-06-25 14:43",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YK39.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -0.2,
+      "revenueGrowth": 6.5
+    },
+    "7550": {
+      "edinetDocument": "S100YKA9",
+      "edinetSubmittedAt": "2026-06-25 15:31",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKA9.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 8.4,
+      "revenueGrowth": 11.2
+    },
+    "7616": {
+      "edinetDocument": "S100YG3O",
+      "edinetSubmittedAt": "2026-06-22 15:49",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YG3O.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 22.0,
+      "revenueGrowth": 11.5
+    },
+    "7867": {
+      "edinetDocument": "S100YHL0",
+      "edinetSubmittedAt": "2026-06-24 11:27",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHL0.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -2.5,
+      "revenueGrowth": 8.1
+    },
+    "8006": {
+      "edinetDocument": "S100YIWQ",
+      "edinetSubmittedAt": "2026-06-25 09:16",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIWQ.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 6.0,
+      "revenueGrowth": 2.7
+    },
+    "8043": {
+      "edinetDocument": "S100YIM9",
+      "edinetSubmittedAt": "2026-06-24 15:03",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIM9.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -3.1,
+      "revenueGrowth": 2.8
+    },
+    "8136": {
+      "edinetDocument": "S100YNR0",
+      "edinetSubmittedAt": "2026-06-30 16:52",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YNR0.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 50.3,
+      "revenueGrowth": 33.9
+    },
+    "8153": {
+      "edinetDocument": "S100YE7I",
+      "edinetSubmittedAt": "2026-06-22 09:43",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE7I.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 25.6,
+      "revenueGrowth": 6.8
+    },
+    "8214": {
+      "edinetDocument": "S100YFPQ",
+      "edinetSubmittedAt": "2026-06-22 16:35",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFPQ.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 8.3,
+      "revenueGrowth": 1.0
+    },
+    "9021": {
+      "edinetDocument": "S100YCFK",
+      "edinetSubmittedAt": "2026-06-16 13:05",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCFK.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 9.9,
+      "revenueGrowth": 8.1
+    },
+    "9022": {
+      "edinetDocument": "S100YD7H",
+      "edinetSubmittedAt": "2026-06-22 14:41",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD7H.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 18.1,
+      "revenueGrowth": 9.5
+    },
+    "9201": {
+      "edinetDocument": "S100YFIO",
+      "edinetSubmittedAt": "2026-06-22 15:30",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFIO.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 23.0,
+      "revenueGrowth": 9.1
+    },
+    "9202": {
+      "edinetDocument": "S100YKL4",
+      "edinetSubmittedAt": "2026-06-25 11:21",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKL4.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 10.6,
+      "revenueGrowth": 12.3
+    },
+    "9432": {
+      "edinetDocument": "S100YCP3",
+      "edinetSubmittedAt": "2026-06-16 15:51",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCP3.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -16.1,
+      "revenueGrowth": -13.2
+    },
+    "9434": {
+      "edinetDocument": "S100YE76",
+      "edinetSubmittedAt": "2026-06-19 15:30",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE76.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 5.4,
+      "revenueGrowth": 7.6
+    },
+    "9791": {
+      "edinetDocument": "S100YJP6",
+      "edinetSubmittedAt": "2026-06-25 13:26",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJP6.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": 44.0,
+      "revenueGrowth": 5.3
+    },
+    "9831": {
+      "edinetDocument": "S100YJWD",
+      "edinetSubmittedAt": "2026-06-25 15:35",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJWD.pdf",
+      "fiscalDate": "2026-03-31",
+      "profitGrowth": -62.2,
+      "revenueGrowth": 3.9
     }
   }
 }
