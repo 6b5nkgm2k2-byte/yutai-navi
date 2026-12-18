@@ -1,5 +1,5 @@
 {
-  "edinetScannedThrough": "2026-12-16",
+  "edinetScannedThrough": "2026-12-17",
   "entries": {
     "1333": {
       "edinetDocument": "S100YCK1",
@@ -78,6 +78,14 @@
       "fiscalDate": "2026-03-31",
       "profitGrowth": -29.9,
       "revenueGrowth": -5.6
+    },
+    "2122": {
+      "edinetDocument": "S100ZOFZ",
+      "edinetSubmittedAt": "2026-12-17 15:36",
+      "financialSource": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZOFZ.pdf",
+      "fiscalDate": "2026-09-30",
+      "profitGrowth": 68.4,
+      "revenueGrowth": 8.3
     },
     "2222": {
       "edinetDocument": "S100YCOO",
